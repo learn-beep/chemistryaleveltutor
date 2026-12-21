@@ -14,6 +14,13 @@ const latest = allPapers.filter((p) => p.kind === 'exam').map((p) => p.series).s
 <Base title="AQA A-level Chemistry: past-paper questions by topic, mark schemes and tutors" context="home" leadLine="Not sure where to start? Tell us the year group and target grade and we will arrange a trial session.">
   <h1>AQA A-level Chemistry, one topic at a time</h1>
   <p>{current.toLocaleString()} question parts from {allPapers.length} AQA Chemistry papers from June 2016 to {latest}, sorted by topic, with the mark scheme and the examiner's comment one tap away. Free, no sign-up.</p>
+  <nav class="tool-strip" aria-label="Key tools">
+    <a href="/practice/"><Icon name="target" />Practice</a>
+    <a href="/past-papers/"><Icon name="file" />Past papers</a>
+    <a href="/mechanisms/"><Icon name="pen" />Mechanisms</a>
+    <a href="/maths-skills/"><Icon name="calculator" />Calculations</a>
+    <a href="/required-practicals/"><Icon name="checklist" />Required practicals</a>
+  </nav>
   <p class="muted">AQA A-level 7405 and AS 7404. Sections 3.1.1 to 3.1.7, 3.2.1 to 3.2.3 and 3.3.1 to 3.3.6 are the AS content and the first year of the A level; the rest is A-level only. The June 2026 papers will be added when AQA makes them public.</p>
 
   <p class="board-note">Studying <strong>OCR A</strong> (H432 / H032)? <a href="/">Go to the OCR section</a>. Studying <strong>Edexcel</strong> (9CH0 / 8CH0)? <a href="/edexcel/">Go to the Edexcel section</a>.</p>
@@ -23,14 +30,6 @@ const latest = allPapers.filter((p) => p.kind === 'exam').map((p) => p.series).s
     <dl><div><dt>Checklist ticks</dt><dd id="pr-ticks">0</dd></div><div><dt>Questions marked</dt><dd id="pr-q">0</dd></div><div><dt>Weakest topic</dt><dd id="pr-weak">—</dd></div></dl>
     <a href="/planner/">Build a plan from these</a> · <a href="/specification/">Checklist</a>
   </div>
-
-  <nav class="tool-strip" aria-label="Key tools">
-    <a href="/practice/"><Icon name="target" />Practice</a>
-    <a href="/past-papers/"><Icon name="file" />Past papers</a>
-    <a href="/mechanisms/"><Icon name="pen" />Mechanisms</a>
-    <a href="/maths-skills/"><Icon name="calculator" />Calculations</a>
-    <a href="/required-practicals/"><Icon name="checklist" />Required practicals</a>
-  </nav>
 
   <label for="topic-search" class="muted h-ico"><Icon name="search" />Find a topic</label>
   <input id="topic-search" class="search" type="search" placeholder="e.g. moles, Kp, transition metals, NMR" autocomplete="off" />
