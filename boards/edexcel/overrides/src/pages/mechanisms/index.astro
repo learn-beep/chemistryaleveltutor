@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import QuestionCard from '../../components/QuestionCard.astro';
 import { allQuestions, allTopics } from '../../lib/data';
@@ -18,10 +19,10 @@ const others = 'The papers also ask you to complete or deduce unfamiliar mechani
 <Base title="Edexcel A-level Chemistry mechanisms: every mechanism question with the mark scheme" description="Every Edexcel Chemistry past-paper mechanism question (radical substitution, electrophilic addition, nucleophilic substitution, SN1 and SN2, nucleophilic addition, electrophilic substitution) with the mark scheme's mechanism behind the button, plus a checklist of what each curly arrow must show." context="mechanisms" leadLine="Curly arrows starting in the wrong place? It is one of the quickest things a tutor can put right.">
   <h1>Mechanisms</h1>
   <p>{qs.length} past-paper questions that ask you to name, outline or complete a mechanism, by topic, each with the mark scheme's own mechanism behind the button. A curly arrow shows the movement of a pair of electrons: it must start at a bond or a lone pair and finish at the atom or bond where the electrons go. Most of the marks lost here are for arrows that start or end in the wrong place, and for missing lone pairs and charges.</p>
-  <h2>The mechanisms you must be able to outline</h2>
+  <h2 class="h-ico"><Icon name="network" />The mechanisms you must be able to outline</h2>
   <div class="table-wrap"><table><thead><tr><th>Mechanism</th><th>Level</th><th>What the mark scheme looks for</th><th>Questions</th></tr></thead>
   <tbody>{families.map(([name, slug, level, note]) => <tr><td><a href={`/questions/${slug}/`}>{name}</a></td><td>{level}</td><td>{note}</td><td>{qs.filter((q) => q.topics.includes(slug)).length ? <a href={`#${slug}`}>{qs.filter((q) => q.topics.includes(slug)).length} here</a> : <a href={`/questions/${slug}/`}>topic page</a>}</td></tr>)}</tbody></table></div>
   <p class="muted">{others} Written by the site from the specification and the mark schemes; being checked by our tutor.</p>
-  <h2>Every mechanism question, by topic</h2>
+  <h2 class="h-ico"><Icon name="pen" />Every mechanism question, by topic</h2>
   {byTopic.map(([t, x]) => <section id={t.slug}><h3><a href={`/questions/${t.slug}/`}>{t.name}</a> <span class="muted">({x.length})</span></h3>{x.map((q) => <QuestionCard q={q} />)}</section>)}
 </Base>

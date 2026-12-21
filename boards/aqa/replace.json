@@ -33,8 +33,8 @@
    "{topic.statements.length} statement{topic.statements.length === 1 ? '' : 's'}"
   ],
   [
-   "<h2>Learning outcomes</h2>",
-   "<h2>Specification statements</h2>"
+   "Learning outcomes</h2>",
+   "Specification statements</h2>"
   ],
   [
    "Show the {topic.statements.length} learning outcomes from the specification",

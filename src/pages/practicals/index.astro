@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import { allQuestions, topicByslug } from '../../lib/data';
 const prac = allQuestions.filter((q) => (q.features || []).includes('practical') && !q.notCurrentSpec);
@@ -26,12 +27,12 @@ const ref = (q) => `${q.series.replace('June ', 'Jun ').replace('November ', 'No
 <Base title="OCR A-level Chemistry practical questions by PAG, with mark schemes" description="Every OCR Chemistry A past-paper question on practical work, sorted by Practical Activity Group (PAG 1 to 12): titrations, enthalpy, rates, qualitative analysis, organic synthesis and electrochemical cells, plus the planning, uncertainty and evaluation questions." context="practicals" leadLine="Practical questions are 15% of the marks and the easiest to lose. A tutor can take you through each PAG.">
   <h1>Practical questions by PAG</h1>
   <p>At least 15% of the marks on the written papers are for practical skills: Module 1 of the specification. OCR groups the practical work into twelve Practical Activity Groups (PAGs). Below is what each involves, what the papers ask about it, and every past-paper question tagged to it. There are {prac.length} practical question parts in total; <a href="/questions/type/practical-questions/">see them all with their mark schemes</a>.</p>
-  <h2>The Practical Activity Groups</h2>
+  <h2 class="h-ico"><Icon name="flask" />The Practical Activity Groups</h2>
   <div class="table-wrap"><table><thead><tr><th>PAG</th><th>Activity</th><th>What the papers ask</th><th>Questions</th></tr></thead>
   <tbody>{Object.keys(how).map((c) => <tr><td>{codes[c] ? <a href={`#${c.replace(' ', '')}`}>{c}</a> : c}</td><td>{codes[c]?.text || (c === 'PAG 12' ? 'Research skills' : '')}</td><td>{how[c]}</td><td>{codes[c]?.qs.length || 0}</td></tr>)}</tbody></table></div>
   <p class="muted">Descriptions written by the site from the specification (section 5g) and the mark schemes; being checked by our tutor. The Practical Endorsement itself is assessed by your teacher and reported separately as a pass.</p>
-  {order.map((c) => <section id={c.replace(' ', '')}><h2>{c}: {codes[c].text}</h2><p class="muted">{how[c]}</p>
+  {order.map((c) => <section id={c.replace(' ', '')}><h2 class="h-ico"><Icon name="flask" />{c}: {codes[c].text}</h2><p class="muted">{how[c]}</p>
     <ul class="qlinks">{codes[c].qs.sort((a, b) => b.year - a.year).map((q) => <li><a href={`/questions/${q.topics[0]}/#${q.id}`}>{ref(q)}</a> <span class="muted">{q.marks} mark{q.marks === 1 ? '' : 's'} · {topicByslug.get(q.topics[0])?.name}</span></li>)}</ul></section>)}
-  <section id="skills"><h2>Planning, analysis and evaluation</h2><p class="muted">Questions on experimental design, variables, anomalies, uncertainties and improvements that are not tied to one PAG.</p>
+  <section id="skills"><h2 class="h-ico"><Icon name="flask" />Planning, analysis and evaluation</h2><p class="muted">Questions on experimental design, variables, anomalies, uncertainties and improvements that are not tied to one PAG.</p>
     <details class="spec-fold"><summary>{skillsOnly.length} questions</summary><ul class="qlinks">{skillsOnly.sort((a, b) => b.year - a.year).map((q) => <li><a href={`/questions/${q.topics[0]}/#${q.id}`}>{ref(q)}</a> <span class="muted">{q.marks} mark{q.marks === 1 ? '' : 's'} · {topicByslug.get(q.topics[0])?.name}</span></li>)}</ul></details></section>
 </Base>

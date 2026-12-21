@@ -9,14 +9,14 @@ const byTopic = allTopics.map((t) => [t, lor.filter((q) => q.topics.includes(t.s
 <Base title="Every OCR A-level Chemistry six-mark level of response question, by topic, with a timed tool" description="All the six-mark level of response questions (the ones marked with an asterisk) set on OCR Chemistry A since 2016, grouped by topic, with a timed practice tool that reveals the mark scheme's levels and indicative points." context="six-mark-questions" leadLine="Stuck at Level 2 on the six-markers? Message us.">
   <h1>Six-mark level of response questions</h1>
   <p>{lor.length} level of response questions, the ones marked with an asterisk (*), grouped by topic. Each A-level paper has two of them; each AS paper has one or two. Pick one to answer under timed conditions (about eight minutes), then open the mark scheme with its three levels and indicative points and decide your level.</p>
-  <h2>How they are marked</h2>
+  <h2 class="h-ico"><Icon name="check" />How they are marked</h2>
   <div class="table-wrap"><table><thead><tr><th>Level</th><th>Marks</th><th>What it takes</th></tr></thead><tbody>
     <tr><td>Level 3</td><td>5–6</td><td>All the strands of the question are answered with correct chemistry, in a clear and logical line of reasoning, with the evidence or working to support it.</td></tr>
     <tr><td>Level 2</td><td>3–4</td><td>Most of the chemistry is right but one strand is missing or wrong, or the reasoning has some structure but gaps.</td></tr>
     <tr><td>Level 1</td><td>1–2</td><td>Some correct points, but one strand only or an answer without a clear structure.</td></tr>
   </tbody></table></div>
   <p class="muted">The examiner first decides the level from the chemistry, then picks the higher or lower mark in that level from how well the answer is communicated. Most questions have two or three strands (for example: do the calculation, identify the compound, explain the evidence): attempt every strand. Summary written by the site from OCR's marking instructions; being checked by our tutor.</p>
-  <h2>Timed practice</h2>
+  <h2 class="h-ico"><Icon name="timer" />Timed practice</h2>
   <div class="panel">
     <div class="chips" id="topic-chips">{byTopic.map(([t]) => <button class="chip" type="button" data-topic={t.slug} aria-pressed="false">{t.name.split(':')[0]}</button>)}</div>
     <div class="chips" data-group="level"><button class="chip" type="button" data-v="" aria-pressed="true">Either</button><button class="chip" type="button" data-v="A level">A level</button><button class="chip" type="button" data-v="AS">AS</button></div>
@@ -26,7 +26,7 @@ const byTopic = allTopics.map((t) => [t, lor.filter((q) => q.topics.includes(t.s
     <div class="playbar"><span id="which"></span><span class="timer" id="timer">8:00</span><button class="btn" type="button" id="starttimer"><Icon name="timer" />Start the clock</button></div>
     <div id="card"></div>
   </div>
-  <h2>All the questions by topic</h2>
+  <h2 class="h-ico"><Icon name="pen" />All the questions by topic</h2>
   {byTopic.map(([t, qs]) => <><h3><a href={`/questions/${t.slug}/`}>{t.name}</a> <span class="muted">({qs.length})</span></h3>
     <div class="table-wrap"><table><thead><tr><th>Series</th><th>Paper</th><th>What it asks</th></tr></thead>
     <tbody>{qs.map((q) => <tr><td>{q.series}</td><td>{q.level === 'AS' ? 'AS ' : ''}{q.paper} Q{q.question}</td><td><a href={`/questions/${t.slug}/#${q.id}`}>{title(q)}</a></td></tr>)}</tbody></table></div></>)}

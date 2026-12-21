@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import { OCR_MATERIALS } from '../../lib/data';
 const given = [
@@ -31,12 +32,12 @@ const learn = [
   <h1>The Data Sheet: what is given, and what you must learn</h1>
   <p>Every OCR Chemistry A paper comes with the Data Sheet. It gives you a few constants, the spectroscopy tables and the Periodic Table, and very few equations. Since 2022 it has been printed at the back of the question paper; before that it was a separate booklet. The past-paper questions on this site do not include it, so have a copy beside you.</p>
   <p><a class="btn" href={OCR_MATERIALS} rel="noopener">Get the Data Sheet from OCR</a></p>
-  <h2>On the Data Sheet</h2>
+  <h2 class="h-ico"><Icon name="sigma" />On the Data Sheet</h2>
   <div class="table-wrap"><table><thead><tr><th>Item</th><th>What it gives</th></tr></thead><tbody>{given.map(([a, b]) => <tr><td>{a}</td><td>{b}</td></tr>)}</tbody></table></div>
-  <h2>Not on the Data Sheet: learn these</h2>
+  <h2 class="h-ico"><Icon name="lightbulb" />Not on the Data Sheet: learn these</h2>
   <div class="table-wrap"><table><thead><tr><th>Area</th><th>What to know</th></tr></thead><tbody>{learn.map(([a, b]) => <tr><td>{a}</td><td>{b}</td></tr>)}</tbody></table></div>
   <p class="muted">Both lists were written by the site from OCR's Data Sheet and specification and are being checked by our tutor. If something here differs from the Data Sheet in front of you, the Data Sheet is right: please <a href="/report/">tell us</a>.</p>
-  <h2>Using it in the exam</h2>
+  <h2 class="h-ico"><Icon name="sigma" />Using it in the exam</h2>
   <ul>
     <li>Use the relative atomic masses as printed, to one decimal place. Mark schemes are written from those values.</li>
     <li>In infrared questions quote the wavenumber range and the bond, for example "broad peak at 2500–3300 cm⁻¹, O–H in a carboxylic acid".</li>
