@@ -3,6 +3,7 @@ import { groupIcon, iconSvg } from '../lib/icons.js';
 import Base from '../layouts/Base.astro';
 import { allTopics, allQuestions, allPapers } from '../lib/data';
 import Icon from '../components/Icon.astro';
+import BiologyPromo from '../components/BiologyPromo.astro';
 import { badgeClass, badgeText } from '../lib/groups';
 const order = ['amount-of-substance','introduction-to-organic-chemistry','bonding','atomic-structure','energetics','transition-metals','carboxylic-acids-and-derivatives','alcohols','acids-and-bases','chemical-equilibria-and-kc','group-7-the-halogens','redox','rate-equations','alkenes','halogenoalkanes','electrode-potentials-and-cells'];
 const top = order.map((s) => allTopics.find((t) => t.slug === s)).filter(Boolean);
@@ -55,6 +56,8 @@ const latest = allPapers.filter((p) => p.kind === 'exam').map((p) => p.series).s
     <a class="tile-card" href="/grade-boundaries/"><Icon name="calendar" /><strong>Boundaries and dates</strong><span>Grade calculator and the 2027 exam dates with a countdown</span></a>
     <a class="tile-card" href="/tutors/"><Icon name="users" /><strong>Your tutor</strong><span>Online one-to-one lessons with a specialist A-level chemistry tutor</span></a>
   </div>
+
+  <BiologyPromo placement="home" />
 
   <script define:vars={{ topics, icons }}>
     try {
