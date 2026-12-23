@@ -5,19 +5,30 @@
     "text": "Free tools that compare your grades and UCAT score with what each UK school asks for.",
     "line": "Thinking about medicine or dentistry? See which schools fit your grades:",
     "links": [
-      { "label": "Medical school matcher", "url": "https://www.alevelbiologytutor.com/medicine-applications" },
-      { "label": "Dental school matcher", "url": "https://www.alevelbiologytutor.com/dental-school-matcher" }
+      {
+        "label": "Medical school matcher",
+        "url": "https://www.alevelbiologytutor.com/medicine-applications"
+      },
+      {
+        "label": "Dental school matcher",
+        "url": "https://www.alevelbiologytutor.com/dental-school-matcher"
+      }
     ]
   },
   "classes": {
     "campaign": "group_classes",
     "heading": "Taking A-level Biology too?",
-    "text": "Weekly online group classes for AQA and OCR A Biology, Year 12 and Year 13, taught by Tom, who has nearly 30 years of sixth-form teaching experience. £45 a class, pay after each lesson, no block booking.",
-    "line": "Taking A-level Biology too? Weekly online group classes for AQA and OCR A, £45 a class:",
+    "text": "Understand each topic properly, then practise the exam questions on it with a teacher who shows you where the marks are. Students come away more confident and better prepared for a higher grade. Weekly online group classes for AQA and OCR A, Year 12 and Year 13, taught by Tom, who has nearly 30 years of sixth-form teaching experience. £45 a class, pay after each lesson, no block booking.",
+    "line": "Taking A-level Biology too? Build your understanding and exam technique in weekly online group classes for AQA and OCR A, £45 a class:",
     "links": [
-      { "label": "AQA Biology classes", "url": "https://www.alevelbiologytutor.com/weekly-group-tutorials#aqa" },
-      { "label": "OCR A Biology classes", "url": "https://www.alevelbiologytutor.com/weekly-group-tutorials#ocr-a" }
-    ],
-    "other": { "text": "On another board?", "label": "One-to-one Biology tutoring", "url": "https://www.alevelbiologytutor.com/" }
+      {
+        "label": "AQA Biology classes",
+        "url": "https://www.alevelbiologytutor.com/weekly-group-tutorials#aqa"
+      },
+      {
+        "label": "OCR A Biology classes",
+        "url": "https://www.alevelbiologytutor.com/weekly-group-tutorials#ocr-a"
+      }
+    ]
   }
 }
