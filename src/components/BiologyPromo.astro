@@ -27,6 +27,7 @@ const items = show.map((k) => ({ key: k, ...promos[k] })).filter((p) => p.headin
         <div class="promo" data-promo={p.key} data-placement={placement}>
           <h2>{p.heading}</h2>
           <p>{p.text}</p>
+          {p.facts && <p>{p.facts}</p>}
           <div class="btn-row">
             {p.links.map((l) => <a class="btn" href={tag(l.url, p.campaign)}>{l.label}</a>)}
           </div>

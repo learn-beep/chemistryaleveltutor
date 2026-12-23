@@ -18,8 +18,8 @@
   "classes": {
     "campaign": "group_classes",
     "heading": "Taking A-level Biology too?",
-    "text": "Understand each topic properly, then practise the exam questions on it with a teacher who shows you where the marks are. Students come away more confident and better prepared for a higher grade. Weekly online group classes for AQA and OCR A, Year 12 and Year 13, taught by Tom, who has nearly 30 years of sixth-form teaching experience. £45 a class, pay after each lesson, no block booking.",
-    "line": "Taking A-level Biology too? Build your understanding and exam technique in weekly online group classes for AQA and OCR A, £45 a class:",
+    "text": "Finally understand the topics you find hard, and practise the exam questions that go with them. More confidence, better grades.",
+    "line": "Taking A-level Biology too? Finally understand the topics you find hard in weekly online group classes for AQA and OCR A, £45 a class:",
     "links": [
       {
         "label": "AQA Biology classes",
@@ -29,6 +29,7 @@
         "label": "OCR A Biology classes",
         "url": "https://www.alevelbiologytutor.com/weekly-group-tutorials#ocr-a"
       }
-    ]
+    ],
+    "facts": "Weekly online group classes for AQA and OCR A, Year 12 and Year 13, with Tom, a Biology teacher for nearly 30 years. £45 a class, pay after each lesson."
   }
 }
