@@ -37,10 +37,11 @@ const items = show.map((k) => ({ key: k, ...promos[k] })).filter((p) => p.headin
     </section>
   )}
 <script is:inline>
+  if (!window.__promoBound) { window.__promoBound = true;
   document.addEventListener('click', function (e) {
     var a = e.target.closest('[data-promo] a');
     if (!a || typeof window.gtag !== 'function') return;
     var box = a.closest('[data-promo]');
     window.gtag('event', 'promo_click', { promo: box.getAttribute('data-promo'), placement: box.getAttribute('data-placement'), link_text: a.textContent.trim(), link_url: a.href });
-  });
+  }); }
 </script>
