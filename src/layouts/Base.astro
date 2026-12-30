@@ -6,7 +6,7 @@ import BottomBar from '../components/BottomBar.astro';
 import Footer from '../components/Footer.astro';
 import LeadBlock from '../components/LeadBlock.astro';
 import site from '../data/site.json';
-const { title, description = 'Free OCR A-level Chemistry past-paper questions, mark schemes, examiner comments and practice, with OCR specialist tutors.', context = 'site', lead = true, leadLine } = Astro.props;
+const { title, description = 'Free OCR A-level Chemistry past-paper questions, mark schemes, examiner comments and practice, with OCR specialist tutors.', context = 'site', lead = true, leadLine, leadHeading } = Astro.props;
 const canonical = new URL(Astro.url.pathname, site.domain).href;
 const isHome = Astro.url.pathname === '/';
 const websiteLd = { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, alternateName: [new URL(site.domain).hostname.replace(/^www\./, ''), 'OCR A-level Chemistry Tutor'], url: site.domain + '/' };
@@ -36,7 +36,7 @@ const websiteLd = { '@context': 'https://schema.org', '@type': 'WebSite', name: 
     <Header />
     <main class="wrap">
       <slot />
-      {lead && <LeadBlock context={context} line={leadLine} />}
+      {lead && <LeadBlock context={context} line={leadLine} heading={leadHeading} />}
     </main>
     <Footer />
     <BottomBar context={context} />

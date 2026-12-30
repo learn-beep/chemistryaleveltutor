@@ -61,6 +61,7 @@ const asPaper = mod <= 4 ? 'AS Papers 1 and 2' : null;
   </div><div class="count" id="count"></div></div>
   <Hint id="reveal" text="Tap a question to zoom it. Where a part needs a table, graph or structure from an earlier part, that part folds out above it; the mark scheme and examiner's comment open underneath. Have the OCR Data Sheet beside you." />
   {qs.map((q) => <QuestionCard q={q} />)}
+  <p class="tutor-line">Stuck on this topic? <a href="/tutors/" data-tutor-line>Laraib teaches it one-to-one online</a>.</p>
 
   <script define:vars={{ slug: topic.slug }}>
     try { const s = JSON.parse(localStorage.getItem('malt-scores') || '{}')[slug]; if (s && s.total) { const el = document.getElementById('myscore'); el.hidden = false; el.innerHTML = `Your practice score on this topic: <strong>${s.earned}/${s.total}</strong> (${Math.round(100 * s.earned / s.total)}%) over ${s.n} question${s.n === 1 ? '' : 's'}. <a href="/practice/">Practise more</a>`; } } catch {}
