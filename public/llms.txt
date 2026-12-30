@@ -1,0 +1,54 @@
+# A-level Chemistry Tutor (chemistryaleveltutor.com)
+
+> Free A-level Chemistry revision for three exam boards: OCR A (H432), AQA (7405) and Pearson Edexcel (9CH0). Past-paper questions sorted by topic with mark schemes and examiners' comments, practice tools and reference pages. The site also offers online one-to-one A-level Chemistry tutoring with Laraib, who teaches all exam boards, at £100 per hour.
+
+Past-paper questions, mark schemes and examiner reports are the copyright of the exam boards and are shown free for study. The site is run by aleveltutors.online Limited (Winchester, England). All tutoring is online.
+
+## Exam board home pages
+
+- [OCR A-level Chemistry A](https://www.chemistryaleveltutor.com/): home page for OCR A, questions by topic, past papers and practice
+- [AQA A-level Chemistry](https://www.chemistryaleveltutor.com/aqa/): home page for AQA
+- [Edexcel A-level Chemistry](https://www.chemistryaleveltutor.com/edexcel/): home page for Pearson Edexcel
+
+## Tutoring
+
+- [A-level chemistry tutor: Laraib](https://www.chemistryaleveltutor.com/tutors/): online one-to-one lessons for OCR A, AQA, Edexcel and other boards; £100 per hour; the first lesson is a paid trial; no packages, pay lesson by lesson; student reviews
+
+## Questions by topic
+
+- [OCR A questions by topic](https://www.chemistryaleveltutor.com/questions/): every topic in the OCR A specification, each with its past-paper questions, mark schemes and examiners' comments
+- [AQA questions by topic](https://www.chemistryaleveltutor.com/aqa/questions/)
+- [Edexcel questions by topic](https://www.chemistryaleveltutor.com/edexcel/questions/)
+
+## Past papers
+
+- [OCR A past papers](https://www.chemistryaleveltutor.com/past-papers/)
+- [AQA past papers](https://www.chemistryaleveltutor.com/aqa/past-papers/)
+- [Edexcel past papers](https://www.chemistryaleveltutor.com/edexcel/past-papers/)
+
+## Practice and revision tools
+
+- [Practice (OCR A)](https://www.chemistryaleveltutor.com/practice/): self-marked practice on past-paper questions
+- [Practice (AQA)](https://www.chemistryaleveltutor.com/aqa/practice/)
+- [Practice (Edexcel)](https://www.chemistryaleveltutor.com/edexcel/practice/)
+- [Mock paper builder](https://www.chemistryaleveltutor.com/mock/)
+- [Flashcards](https://www.chemistryaleveltutor.com/flashcards/)
+- [Revision planner](https://www.chemistryaleveltutor.com/planner/)
+- [Six-mark questions](https://www.chemistryaleveltutor.com/six-mark-questions/)
+- [Hardest questions](https://www.chemistryaleveltutor.com/hardest-questions/)
+
+## Reference
+
+- [OCR Data Sheet: what is given and what must be learnt](https://www.chemistryaleveltutor.com/data-sheet/)
+- [Organic mechanisms](https://www.chemistryaleveltutor.com/mechanisms/)
+- [Maths skills and calculations](https://www.chemistryaleveltutor.com/maths-skills/)
+- [Practicals (PAGs)](https://www.chemistryaleveltutor.com/practicals/)
+- [Specification checklist](https://www.chemistryaleveltutor.com/specification/)
+- [Exam dates](https://www.chemistryaleveltutor.com/exam-dates/)
+- [Grade boundaries](https://www.chemistryaleveltutor.com/grade-boundaries/)
+- [Topic analysis: what comes up](https://www.chemistryaleveltutor.com/analysis/)
+
+## About
+
+- [About this site](https://www.chemistryaleveltutor.com/about/)
+- [Sitemap](https://www.chemistryaleveltutor.com/sitemap-index.xml)
