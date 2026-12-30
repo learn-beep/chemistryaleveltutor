@@ -5,7 +5,7 @@ import { allPapers, OCR_MATERIALS } from '../../lib/data';
 const seriesList = [...new Set(allPapers.map((p) => p.series))];
 const cell = (series, spec, n) => allPapers.find((p) => p.series === series && p.spec === spec && Number(p.paperNo) === n);
 ---
-<Base title="OCR A-level Chemistry past papers (H432 and AS H032) 2016–2025 with question-by-question tables" context="past-papers">
+<Base title="OCR A-level Chemistry past papers (H432 and AS H032) 2016–2025 with question-by-question tables" description="Every OCR A-level Chemistry (H432) and AS (H032) past paper since 2016. Each paper page lists every question with its topic, marks and type, with the mark schemes and the examiners' comments." context="past-papers">
   <h1>OCR A-level Chemistry past papers</h1>
   <p>Every H432 and H032 series since 2016, all from OCR's own downloads. Each paper page lists every question with its topic, marks and type, and shows the questions with their mark schemes and examiner's comments.</p>
   <p><a class="btn" href={OCR_MATERIALS} rel="noopener">OCR's assessment resources</a></p>
