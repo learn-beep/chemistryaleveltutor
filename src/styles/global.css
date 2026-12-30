@@ -400,4 +400,11 @@ h2.strand-head.h-ico:has(+ .topic-list:not(#topic-list) [class*='badge-']) .ico,
 .promo p { margin: 0 0 .5rem; }
 .promo .btn-row { margin: .5rem 0; }
 .promo-line { margin: .75rem 0; }
-@media print { .promo-grid, .promo-line { display: none !important; } }
+.tutor-line { margin: 1.25rem 0; }
+.faq h3 { margin: 1.1rem 0 .25rem; font-size: 1.05rem; }
+.faq p { margin: 0 0 .5rem; }
+.board-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); margin: 1rem 0; }
+.board-grid > div { background: var(--paper); border: 1px solid var(--rule); border-radius: .5rem; padding: .9rem 1rem; }
+.board-grid h3 { margin: 0 0 .4rem; font-size: 1.05rem; }
+.board-grid p { margin: 0 0 .5rem; }
+@media print { .promo-grid, .promo-line, .tutor-line { display: none !important; } }

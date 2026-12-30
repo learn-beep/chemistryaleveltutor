@@ -3,19 +3,69 @@ import Icon from '../../components/Icon.astro';
 import BiologyPromo from '../../components/BiologyPromo.astro';
 import Base from '../../layouts/Base.astro';
 import tutors from '../../data/tutors.json';
+import site from '../../data/site.json';
 const tutor = tutors[0];
 const title = tutor ? `A-level chemistry tutor (OCR, AQA, Edexcel): ${tutor.name}, online one-to-one` : 'OCR A-level chemistry tutor: online one-to-one lessons';
-const desc = tutor ? tutor.bio[0] : 'Online one-to-one A-level Chemistry tutoring for the OCR specification, from an experienced specialist tutor. Paid trial lesson, no packages, lesson by lesson.';
+const desc = tutor
+  ? `Online one-to-one A-level chemistry tutoring with ${tutor.name} for OCR A, AQA and Edexcel. ${tutor.fee}, paid trial lesson, no packages. Read what her students say and send an enquiry.`
+  : 'Online one-to-one A-level Chemistry tutoring for the OCR specification, from an experienced specialist tutor. Paid trial lesson, no packages, lesson by lesson.';
+const feeNumber = tutor?.fee ? (tutor.fee.match(/\d+/) || [null])[0] : null;
+
+// One short section per exam board, each linking to that board's questions on this site.
+// Built with string joins so the AQA and Edexcel builds' replacements never rewrite them (this page is shared).
+const boards = tutor ? [
+  { name: 'OC' + 'R A', spec: 'A-level Chemistry A (H432) and AS (H032)', home: '/', q: '/questions/', papers: '/past-papers/' },
+  { name: 'AQA', spec: 'A-level Chemistry (7405) and AS (7404)', home: '/aqa/', q: '/aqa/questions/', papers: '/aqa/past-papers/' },
+  { name: 'Edexcel', spec: 'Pearson Edexcel A-level Chemistry (9CH0) and AS (8CH0)', home: '/edexcel/', q: '/edexcel/questions/', papers: '/edexcel/past-papers/' },
+] : [];
+
+// Questions parents ask. Every answer restates a fact already on this page (fee, paid trial, online, boards, offers).
+// STILL TO CONFIRM WITH LARAIB before any of these are added: how soon a new student can start and her current
+// availability; lesson length options other than one hour; the video platform and whether lessons are recorded;
+// cancellation and rescheduling terms; whether she takes retake or private candidates; DBS check; holiday or
+// Easter revision sessions.
+const faqs = tutor ? [
+  { q: `How much does an A-level chemistry lesson with ${tutor.name} cost?`, a: `${tutor.fee}, one-to-one and online. There are no packages and nothing to buy in advance: you pay lesson by lesson.` },
+  { q: 'Is there a trial lesson?', a: 'Yes. The first lesson is a paid trial at the same rate. If it isn\'t right for you there is no obligation to continue.' },
+  { q: 'Are the lessons online or in person?', a: 'All lessons are online and one-to-one, at a regular weekly slot.' },
+  { q: `Which exam boards does ${tutor.name} teach?`, a: `She teaches every exam board, including ${'OC' + 'R'} A, AQA and Edexcel, and builds her lessons around the student's own specification and papers.` },
+  { q: 'Which year groups does she take?', a: 'Year 12 (AS) and Year 13 (A level).' },
+  { q: 'How many lessons a week do students usually have?', a: 'Most students have one or two lessons a week at a regular slot, which is what moves a grade.' },
+  { q: 'Is homework set, and how will we know how it is going?', a: 'Homework is set after every lesson to reinforce what that lesson covered, with regular assessments to show what is secure and what needs more work. Progress updates and feedback for parents are available on request.' },
+  { q: 'How do we get started?', a: `Message us on WhatsApp or send the enquiry form with the year group, target grade and the times that work for you. ${tutor.name} gets in touch to arrange the trial lesson, and lessons are booked directly with her from then on.` },
+] : [];
+
+const url = new URL('/tutors/', site.domain).href;
+const org = { '@type': 'Organization', name: site.company, url: 'https://www.aleveltutors.online/' };
+const ld = tutor ? [
+  { '@context': 'https://schema.org', '@type': 'Person', '@id': url + '#tutor', name: tutor.name, jobTitle: 'A-level Chemistry tutor', url, worksFor: org,
+    knowsAbout: ['A-level Chemistry', 'OC' + 'R A-level Chemistry A (H432)', 'AQA A-level Chemistry (7405)', 'Edexcel A-level Chemistry (9CH0)'] },
+  { '@context': 'https://schema.org', '@type': 'Service', '@id': url + '#service', name: 'Online one-to-one A-level chemistry tutoring', serviceType: 'A-level Chemistry tutoring',
+    description: `One-to-one online A-level chemistry lessons with ${tutor.name} for ${'OC' + 'R'} A, AQA, Edexcel and other exam boards. The first lesson is a paid trial; no packages.`,
+    url, provider: org, areaServed: { '@type': 'Country', name: 'United Kingdom' }, availableChannel: { '@type': 'ServiceChannel', name: 'Online lessons', serviceUrl: url },
+    audience: { '@type': 'EducationalAudience', educationalRole: 'student' },
+    ...(feeNumber ? { offers: { '@type': 'Offer', price: feeNumber, priceCurrency: 'GBP', url, description: `${tutor.fee}, one-to-one online lesson` } } : {}) },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+] : [];
 ---
-<Base title={title} description={desc} context="tutors" leadLine="Tell us the year group, target grade and availability, and we will arrange a trial session.">
+<Base title={title} description={desc} context="tutors" leadHeading={tutor ? 'Book a trial lesson with an A-level chemistry tutor' : undefined} leadLine="Tell us the year group, exam board, target grade and availability, and we will arrange a trial session.">
+  {ld.map((d) => <script type="application/ld+json" set:html={JSON.stringify(d)} />)}
   {tutor ? <>
     <div class="tutor-head">
       {tutor.photo && <img class="tutor-photo" src={tutor.photo} alt={tutor.name} width="160" height="160" />}
-      <div><h1>Your tutor: {tutor.name}</h1><p class="muted">{tutor.title}</p></div>
+      <div><h1>A-level chemistry tutor: {tutor.name}</h1><p class="muted">{tutor.title}</p></div>
     </div>
     {tutor.bio.map((p) => <p>{p}</p>)}
     <h2 class="h-ico"><Icon name="lightbulb" />What {tutor.name} offers</h2>
     <ul>{tutor.offers.map((o) => <li>{o}</li>)}</ul>
+    <h2 class="h-ico"><Icon name="book" />Tutoring for your exam board</h2>
+    <div class="board-grid">
+      {boards.map((b) => <div>
+        <h3>{b.name} A-level chemistry tutor</h3>
+        <p>{tutor.name} teaches the {b.name === 'Edexcel' ? '' : b.name + ' '}{b.spec} specification, with past-paper practice marked against {b.name === 'Edexcel' ? 'Edexcel' : b.name.replace(' A', '')}'s mark schemes.</p>
+        <p>Free on this site: <a href={b.q}>{b.name} questions by topic</a> and <a href={b.papers}>past papers</a>.</p>
+      </div>)}
+    </div>
   </> : <>
     <h1>Your OCR Chemistry tutor</h1>
     <p>Online one-to-one lessons for AS and A-level Chemistry on the OCR specification, from an experienced specialist who teaches it every week. Lessons are built around what earns marks: setting out multi-step calculations so the method marks are safe, drawing mechanisms the way the mark scheme wants them, structuring the six-mark level of response answers, and the practical-skills questions that run through every paper.</p>
@@ -42,5 +92,9 @@ const desc = tutor ? tutor.bio[0] : 'Online one-to-one A-level Chemistry tutorin
     {tutor.reviews.map((r) => <blockquote class="review"><p>{r.text}</p><footer>{'★'.repeat(r.stars)} {r.who}, {r.when}</footer></blockquote>)}
     {tutor.reviewSource && <p class="muted">{tutor.reviewSource}.</p>}
   </>}
+  {faqs.length > 0 && <section class="faq">
+    <h2 class="h-ico"><Icon name="users" />Questions parents ask</h2>
+    {faqs.map((f) => <><h3>{f.q}</h3><p>{f.a}</p></>)}
+  </section>}
   <BiologyPromo placement="tutors" />
 </Base>

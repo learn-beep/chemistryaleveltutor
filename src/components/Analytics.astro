@@ -72,6 +72,7 @@ const GA_ID = 'G-DXJWTJVXP0';
       var h = a.getAttribute('href') || '';
       if (/^https?:\/\/(wa\.me|api\.whatsapp\.com)\//.test(h)) track('whatsapp_click', { link_text: a.textContent.trim().slice(0, 80) });
       else if (h.indexOf('mailto:') === 0) track('email_click', { link_text: a.textContent.trim().slice(0, 80) });
+      else if (a.hasAttribute('data-tutor-line')) track('tutor_line_click', {});
     });
     document.addEventListener('submit', function (e) {
       var f = e.target;

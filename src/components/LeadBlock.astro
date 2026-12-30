@@ -1,10 +1,10 @@
 ---
 import { waLink } from '../lib/site';
 import site from '../data/site.json';
-const { context = 'site', line = 'Dropping marks on calculations, mechanisms or the six-markers? Book a trial session with a specialist OCR chemistry tutor.' } = Astro.props;
+const { context = 'site', heading, line = 'Dropping marks on calculations, mechanisms or the six-markers? Book a trial session with a specialist OCR chemistry tutor.' } = Astro.props;
 ---
 <section class="lead-block" id="tutor">
-  <h2>Work with an OCR chemistry tutor</h2>
+  {heading ? <h2>{heading}</h2> : <h2>Work with an OCR chemistry tutor</h2>}
   <p>{line}</p>
   <div class="btn-row">
     <a class="btn btn-wa" href={waLink(context)} rel="noopener">Message us on WhatsApp</a>
