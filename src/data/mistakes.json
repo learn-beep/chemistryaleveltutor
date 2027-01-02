@@ -1,0 +1,142 @@
+{
+  "amount-of-substance": {
+    "intro": "Most marks lost here are lost on the set-up of the calculation, not the arithmetic.",
+    "points": [
+      ["Ignoring the mole ratio.", "Candidates find the moles of one substance and carry the same number across to another, without using the balancing numbers in the equation. Write the ratio down as a separate line before you use it."],
+      ["Using the wrong formula mass for a diatomic element.", "Bromine reacts as Br₂, so the mass of bromine needs the molar mass of Br₂ (159.8 g mol⁻¹), not of one Br atom."],
+      ["Counting molecules when the question asks for atoms.", "The number of hydrogen atoms in a sample of ammonia is three times the number of NH₃ molecules."],
+      ["Mixing cm³ and dm³.", "Concentrations are in mol dm⁻³, so a volume in cm³ must be divided by 1000 first. The reverse slip, leaving an answer in dm³ when cm³ was asked for, is just as common."],
+      ["Forgetting the scaling step in a titration.", "If 25.0 cm³ was taken from a 250 cm³ solution, the moles in the flask must be multiplied by 10. Examiners often see this step missing."],
+      ["Forgetting that some bases release two OH⁻.", "One mole of Ba(OH)₂ gives two moles of hydroxide ions, which changes the pH answer."],
+      ["Using a remembered value when the question supplies data.", "If a gas volume has to be read from a graph or table, use that reading."],
+      ["Wrong number of significant figures.", "If the question says three significant figures, an answer with four loses the mark even when the chemistry is right."],
+      ["Giving a structural formula when a molecular formula is asked for.", ""]
+    ]
+  },
+  "bonding-and-structure": {
+    "intro": "Examiners repeat the same points about shapes and intermolecular forces almost every year.",
+    "points": [
+      ["Leaving out “electron pairs repel”.", "This is the principle behind every shape, and a mark is usually set aside for it. Many answers never say it."],
+      ["Saying that atoms or bonds repel.", "It is the electron pairs around the central atom that repel. Count bonded pairs and lone pairs, not atoms."],
+      ["Missing lone pairs in dot-and-cross diagrams.", "The lone pair on nitrogen, and the three lone pairs on each chlorine, are the ones most often left out."],
+      ["Wrong shapes for PH₃ and H₂S.", "PH₃ is pyramidal (three bonded pairs and one lone pair, about 107°) and H₂S is non-linear (two bonded pairs and two lone pairs, about 104.5°). Trigonal planar and linear are the usual wrong answers."],
+      ["A loose definition of electronegativity.", "It is the ability of an atom to attract the bonding electrons in a covalent bond. Answers that leave out “atom”, or talk about losing electrons and forming ions, do not score."],
+      ["Hydrogen bond diagrams.", "Show two molecules, the dipoles, the lone pair on the oxygen or nitrogen, and the hydrogen bond running from that lone pair to an H on the other molecule. Labelling the covalent O–H bond inside one molecule as the hydrogen bond scores nothing."],
+      ["Missing that a molecule is polar.", "H₂S is polar because it is non-linear, so its dipoles do not cancel. Check the shape before you decide."],
+      ["Putting intermolecular forces into ionic or metallic substances.", "Giant ionic and giant metallic lattices have no molecules, so melting them is about ionic or metallic bonding, not London forces."],
+      ["Ignoring what the question tells you.", "If the question says a substance has hydrogen bonds, compare the strength or number of those hydrogen bonds; do not switch to London forces."]
+    ]
+  },
+  "enthalpy-changes": {
+    "intro": "Signs, multiples and units account for most of the lost marks.",
+    "points": [
+      ["Dropping the minus sign.", "An exothermic change must be written with a negative sign. Examiners name this as one of the most frequent errors in q = mcΔT questions."],
+      ["Using the wrong mass in q = mcΔT.", "The mass is that of the water or solution being heated or cooled, not the mass of the solid or fuel."],
+      ["Mixing J and kJ.", "q = mcΔT gives joules; enthalpy changes are quoted in kJ mol⁻¹. Convert before you divide by moles."],
+      ["Running a Hess cycle the wrong way round.", "Draw the cycle with arrows, then follow them: going against an arrow reverses the sign."],
+      ["Ignoring the balancing numbers.", "Multiply each enthalpy or bond enthalpy by the number of moles in the equation. Four O–H bonds in two water molecules is the classic one to miss."],
+      ["Using the wrong bond.", "Nitrogen gas has a triple bond, N≡N, so the single N–N value from the table is wrong for N₂."],
+      ["Forgetting what a definition fixes.", "Enthalpy change of neutralisation is per one mole of water formed, so an equation that makes two moles of water has to be halved."],
+      ["Energy profile arrows.", "The activation energy arrow starts at the reactant line and ends at the top of the curve. Arrows drawn from the product line or from the axis, and labels with no arrow, lose the mark."],
+      ["Wrong number of significant figures,", "especially when the question asks for two."]
+    ]
+  },
+  "periodicity": {
+    "intro": "Ionisation energy equations and melting-point trends are where candidates slip most.",
+    "points": [
+      ["Ionisation equations with missing or wrong state symbols.", "Every species is gaseous: X(g) → X⁺(g) + e⁻. Examiners also see (s) and (aq), two electrons removed at once, and a negative ion formed."],
+      ["Second ionisation energy.", "The electron is removed from a 1+ ion, so the equation starts with X⁺(g), and the explanation should refer to the ion and its ionic radius."],
+      ["Reading successive ionisation energies.", "The group number is the number of electrons removed before the big jump, not the number at the end of it."],
+      ["Explaining the dips with the general trend.", "The fall from Group 2 to Group 3 is because the electron leaves a p sub-shell of higher energy than the s sub-shell. The fall from Group 5 to Group 6 is because two electrons are paired in one p orbital and repel. Nuclear charge and atomic radius do not explain either."],
+      ["Loose wording about orbitals and sub-shells.", "“Four electrons in the sub-shell” is not the same as “a pair of electrons in one orbital”. Examiners say imprecise language is the commonest reason the mark is withheld."],
+      ["Melting points across Period 3.", "They rise from Na to Al (metallic), peak at Si (giant covalent), then drop sharply for the simple molecules. Candidates often carry the rise on past silicon or confuse the graph with ionisation energy."],
+      ["Leaving out “giant”.", "Write giant metallic lattice, giant ionic lattice or giant covalent lattice. Silicon is giant covalent, not simple molecular."],
+      ["“Nuclear radius” for atomic radius.", "Use atomic radius for atoms and ionic radius for ions."]
+    ]
+  },
+  "rate-equations": {
+    "intro": "The chemistry is usually known; the marks go on how the orders are worked out and explained.",
+    "points": [
+      ["Taking orders from the balanced equation.", "Orders come from experimental data or from the rate-determining step, never from the balancing numbers of the overall equation."],
+      ["Calling a reactant zero order because the pattern is not obvious.", "If two concentrations change between experiments, allow for the order you already know, then see what is left."],
+      ["Explaining orders in a paragraph.", "The best answers list the comparison: which two experiments, what happened to the concentration, what happened to the rate, therefore the order."],
+      ["Leaving k out of the rate equation,", "or writing a Kc expression instead."],
+      ["Units of k.", "Work them out by cancelling each time; they change with the overall order."],
+      ["Half-life.", "For a first order reaction the half-life is constant and does not change when the concentration changes. Use k = ln 2 ÷ t½, not 1 ÷ t½."],
+      ["Confusing the two graphs.", "A rate–concentration graph and a concentration–time graph for the same order look different. Check the axes before deciding the order."],
+      ["Arrhenius plots.", "The gradient is −Ea ÷ R, so multiply the gradient by R (do not divide), give Ea as a positive value, and convert to kJ mol⁻¹."],
+      ["Two-step mechanisms.", "The species and their numbers in the slow step must match the rate equation, and the steps must add up to the overall equation."]
+    ]
+  },
+  "acids-bases-and-buffers": {
+    "intro": "The commonest fault is choosing the wrong type of pH calculation for the solution in front of you.",
+    "points": [
+      ["Using the weak acid method for a buffer.", "In a buffer, [H⁺] = Ka × [HA] ÷ [A⁻]. Squaring [H⁺], as you would for a weak acid alone, gives the wrong answer."],
+      ["Putting the acid and salt concentrations in the wrong way round", "in the Ka expression."],
+      ["Not allowing for the reaction when a buffer is made by partial neutralisation.", "The moles of alkali added must be subtracted from the moles of HA to find the HA left; the moles of A⁻ formed equal the moles of alkali."],
+      ["Strong bases.", "Find [OH⁻] first, then use Kw. Remember that Ba(OH)₂ gives two OH⁻ per formula unit."],
+      ["Forgetting a dilution, or using the wrong factor.", "Diluting 10 cm³ to 100 cm³ divides the concentration by 10."],
+      ["Writing Ka with shorthand.", "Use the full formulae in square brackets, not HA or [H]², unless the question allows it."],
+      ["“Does not fully dissociate”.", "Write that a weak acid partially dissociates, and link that to a lower H⁺ concentration than a strong acid of the same concentration."],
+      ["“Water is neutral because its pH is 7”.", "Water is neutral because [H⁺] = [OH⁻]; the pH of pure water changes with temperature."],
+      ["Acid–base pairs described in general terms.", "Use the equilibrium in the question: say which species donates a proton and which accepts it. Electrons and OH⁻ are not part of the definition."],
+      ["Ionic equations that still contain spectator ions.", ""]
+    ]
+  },
+  "redox-and-electrode-potentials": {
+    "intro": "Sign errors and half-equations that do not match the species in the question cost the most marks.",
+    "points": [
+      ["Confusing the reducing agent with the species reduced.", "A reducing agent loses electrons and is itself oxidised."],
+      ["Cell potential signs.", "Subtract the more negative electrode potential from the more positive one. Adding the two values, or changing a sign as well as subtracting, is the usual error."],
+      ["Not reversing the more negative system.", "The half-cell with the more negative potential runs in the oxidation direction, so its equilibrium is reversed before the two are combined."],
+      ["Half-equations that start from the wrong species.", "If the question gives Fe²⁺ ions, the half-equation starts with Fe²⁺, not iron metal. Balance with H₂O, H⁺ and electrons, and check the charges on both sides."],
+      ["Incomplete cell diagrams.", "Label the salt bridge and the voltmeter, use a platinum electrode where both species are ions in solution or for the hydrogen electrode, show solutions in both beakers, and quote 298 K, 1 mol dm⁻³ and 100 kPa."],
+      ["Treating a redox titration as a neutralisation.", "The mole ratio comes from the combined redox equation, not from H⁺ + OH⁻."],
+      ["Mixing up sulfate and thiosulfate.", "Sulfate is SO₄²⁻; thiosulfate, used in iodine titrations, is S₂O₃²⁻."],
+      ["Titration readings and means.", "Record burette readings to two decimal places (1.90, not 1.9) and calculate the mean from concordant titres only."],
+      ["Missing the last scaling step,", "for example from the sample to one tablet, or from g to mg."]
+    ]
+  },
+  "transition-elements": {
+    "intro": "Marks go on electron configurations of ions, the wording of definitions and the detail of complex ion diagrams.",
+    "points": [
+      ["Electron configurations of ions.", "When a transition metal atom forms an ion, the 4s electrons are lost before the 3d electrons. Leaving 4s² in the configuration of an ion is the commonest error."],
+      ["Defining a ligand without “lone pair”.", "A ligand donates a lone pair of electrons to the metal ion to form a coordinate bond. “A pair of electrons” is not enough, because it could mean a bonded pair."],
+      ["Complex ions without square brackets or the overall charge.", "Work the charge out from the metal ion and the ligands and write it outside the brackets."],
+      ["3D diagrams.", "Use wedges and dashed bonds to show the shape; diagrams with plain lines only often score nothing. Check that the arrangement you have drawn is physically possible."],
+      ["Calling cis–trans isomerism optical.", "Cisplatin is square planar, with 90° bond angles, and shows cis–trans isomerism only."],
+      ["Drawing the same isomer twice.", "A second optical isomer must be the non-superimposable mirror image, not the first one rotated."],
+      ["Confusing precipitation with ligand substitution.", "Adding a little NaOH(aq) or NH₃(aq) gives a precipitate of the metal hydroxide; an excess of ammonia may then give ligand substitution. Describe what is seen, with the colour, and write the balanced ionic equation."],
+      ["Defining a term when asked to describe a reaction.", "If the question says describe, give the reagents, the observation and the equation for a real example."],
+      ["Leaving Fe²⁺ out of the haemoglobin answer.", "Oxygen binds to the Fe²⁺ ion in haemoglobin by a coordinate bond; carbon monoxide takes its place by ligand substitution."]
+    ]
+  },
+  "aromatic-compounds": {
+    "intro": "Explanations of reactivity and the details of the substitution mechanism are where marks go.",
+    "points": [
+      ["Explaining phenol's reactivity without a comparison.", "The answer needs both halves: in phenol a lone pair from the oxygen is partially delocalised into the ring, so the electron density is higher and the ring attracts electrophiles more strongly than benzene does. “Phenol is more reactive than benzene” on its own scores nothing."],
+      ["Saying the lone pair comes from the OH group.", "It comes from the oxygen atom (or, in phenylamine, from the nitrogen atom). Say which atom."],
+      ["Unbalanced equation for phenol and bromine.", "Three Br₂ give 2,4,6-tribromophenol and three HBr. Leaving out the HBr is the commonest slip."],
+      ["Friedel–Crafts reagents.", "Alkylation needs a haloalkane and a halogen carrier such as AlCl₃; acylation needs an acyl chloride and a halogen carrier. Methane as the reagent, the halogen carrier alone, and invented carriers all appear in the reports."],
+      ["Generating the wrong electrophile.", "In an alkylation the electrophile is the carbocation from the haloalkane, not Cl⁺."],
+      ["Mechanism arrows.", "The first curly arrow goes from the ring to the electrophile. In the last step the arrow starts at the C–H bond, not at the hydrogen atom, and goes back into the ring, and H⁺ is shown as a product."],
+      ["Giving multiply substituted products", "when the question asks for the monosubstituted ones."],
+      ["Naming.", "Use the lowest possible numbers and the prefixes di- and tri-. C₆H₅CH₂OH is phenylmethanol, not a methylphenol."],
+      ["Saying phenol is not an acid.", "Phenol is a weak acid: it reacts with sodium hydroxide to give sodium phenoxide, but not with carbonates."]
+    ]
+  },
+  "carboxylic-acids-and-esters": {
+    "intro": "Most errors are in the by-products of reactions and in small details of structures.",
+    "points": [
+      ["Writing a product where an observation is asked for.", "With a carbonate, the observation is effervescence (fizzing). “Carbon dioxide is formed” names the product, not what you see."],
+      ["Wrong by-product.", "An acid anhydride with an alcohol gives the ester and a carboxylic acid, not water. An acyl chloride with an alcohol, water or an amine gives HCl, not water."],
+      ["Making an acyl chloride.", "With SOCl₂ the other products are SO₂ and HCl. Check the equation balances, and that the acyl chloride group is drawn as COCl with no extra oxygen."],
+      ["Losing or gaining a carbon.", "Hydrolysing a nitrile keeps the carbon count: the nitrile carbon becomes the COOH carbon, so pentanenitrile gives pentanoic acid."],
+      ["Alkaline hydrolysis products.", "Hydrolysis with NaOH(aq) gives the sodium salt of the acid, not the acid. If the other product is a phenol, that is also present as its sodium salt."],
+      ["Explaining solubility by dissociation.", "Small carboxylic acids dissolve because they form hydrogen bonds with water. Draw one clear hydrogen bond with the lone pair and dipoles; extra bonds add chances to lose the mark."],
+      ["Saying “a carboxylic acid” when a specific one is needed.", "Name or draw the actual acid that gives the product in the question."],
+      ["Structure slips.", "Check every carbon has four bonds, and write an aldehyde group as CHO, not COH."],
+      ["Miscounting water in a balanced equation.", "Count the atoms on each side instead of assuming one water per ester or amide link."]
+    ]
+  }
+}

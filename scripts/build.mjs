@@ -36,6 +36,8 @@ for (const board of ['aqa', 'edexcel']) {
   const data = path.join(work, 'src', 'data');
   for (const f of fs.readdirSync(path.join(B, 'data'))) fs.copyFileSync(path.join(B, 'data', f), path.join(data, f));
   for (const f of ['exams.json', 'boundaries.json']) fs.copyFileSync(path.join(B, f), path.join(data, f));
+  // common-mistakes text is per board: the OCR file must not show on another board's topic pages
+  if (!fs.existsSync(path.join(B, 'data', 'mistakes.json'))) fs.writeFileSync(path.join(data, 'mistakes.json'), '{}');
   const cfg = JSON.parse(fs.readFileSync(path.join(B, 'site.config.json'), 'utf8'));
   fs.writeFileSync(path.join(data, 'site.json'), JSON.stringify(cfg.site, null, 2));
   // string replacements, then whole-file overrides and deletions
