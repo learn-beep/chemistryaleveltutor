@@ -42,7 +42,7 @@ const asPaper = mod <= 4 ? 'AS Papers 1 and 2' : null;
   <h2 class="h-ico"><Icon name="checklist" />Learning outcomes</h2>
   <details class="spec-fold"><summary>Show the {topic.statements.length} learning outcomes from the specification</summary><ul class="spec-list">{topic.statements.map((id) => <li><strong>{id}</strong> {topic.statementText[id]}</li>)}</ul></details>
 
-  {mistakes && <><h2 class="h-ico" id="common-mistakes"><Icon name="target" />Common mistakes in {topic.name.toLowerCase()}</h2>
+  {mistakes && <><h2 class="h-ico" id="common-mistakes"><Icon name="target" />Common mistakes: {topic.name}</h2>
   <p>{mistakes.intro} These are the errors OCR's examiners reported on this topic from June 2016 to June 2025, summarised in our own words.</p>
   <ul>{mistakes.points.map(([b, rest]) => <li><strong>{b}</strong>{rest ? ` ${rest}` : ''}</li>)}</ul></>}
 
